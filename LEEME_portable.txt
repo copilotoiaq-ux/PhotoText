@@ -1,0 +1,114 @@
+PhotoText - captura una zona de la pantalla y te da su texto
+=============================================================
+
+QUE ES
+------
+Seleccionas cualquier parte de la pantalla (un PDF escaneado, una imagen, un
+sistema que no deja copiar, una videollamada...) y PhotoText te devuelve el
+texto listo para pegar.
+
+Todo el reconocimiento se hace en tu propio equipo con el motor de Windows y
+funciona sin conexion. Las capturas y el texto nunca salen de tu equipo: lo
+unico que hace por internet es preguntar a GitHub si hay una version nueva.
+
+
+COMO SE USA
+-----------
+1. Descomprime TODA la carpeta PhotoText donde quieras (por ejemplo, en
+   Documentos o en el Escritorio). Debe quedar completa: las subcarpetas
+   "python", "lib" y "app" son necesarias.
+
+   IMPORTANTE: descomprimela de verdad (clic derecho > Extraer todo).
+   Si abres el ZIP y haces doble clic dentro, no funcionara.
+
+2. Doble clic en PhotoText.bat. No se instala nada.
+
+   Si quieres tenerlo mas a mano, ejecuta crear_acceso_directo.bat y
+   tendras un icono en el Escritorio.
+
+3. Atajos (funcionan aunque la ventana este minimizada):
+
+     Ctrl + Shift + S    capturar una zona arrastrando el raton
+     Ctrl + Shift + F    capturar toda la pantalla
+     Ctrl + Shift + W    capturar la ventana activa
+
+   Mientras PhotoText esta abierto, esas combinaciones son suyas: si alguna
+   choca con otro programa (por ejemplo "Guardar como"), cambiala con el
+   boton "Atajos..." de la ventana.
+
+4. La pantalla se oscurece: arrastra un recuadro sobre el texto y suelta.
+   (Esc o clic derecho cancela.)
+
+5. El texto aparece en la ventana y queda copiado al portapapeles
+   automaticamente. Ya puedes pegarlo con Ctrl+V donde quieras.
+
+Tambien puedes usar "Abrir imagen..." (Ctrl+O) o "Pegar imagen" (Ctrl+V) si ya
+tienes una captura o una foto.
+
+El texto se puede corregir antes de copiarlo, y hay botones para guardar el
+texto (.txt) o la imagen (.png).
+
+
+OPCIONES
+--------
+- Idioma: automatico (el de tu Windows) o uno concreto.
+- Copiar al portapapeles automaticamente.
+- Ocultar esta ventana al capturar.
+- Unir lineas en un parrafo: util cuando el texto viene partido en varias
+  lineas y lo quieres seguido.
+- Sumar numeros: muestra un panel con todos los numeros del texto y su total.
+  Un clic en un numero lo excluye de la suma (o lo vuelve a incluir). Ignora
+  fechas, horas y codigos, y entiende tanto 1.234,56 como 1,234.56.
+
+
+HISTORIAL
+---------
+El boton "Historial" muestra tus ultimas 20 capturas con su texto. Doble clic
+en una para volver a abrirla (por ejemplo, para sumar de nuevo o repetir el
+OCR). Se guardan solo en tu equipo; desde esa ventana puedes borrarlas todas
+o desactivar el historial.
+
+
+VERSIONES NUEVAS
+----------------
+Al abrirse, PhotoText comprueba si hay una version mas nueva. Si la hay,
+aparece un enlace azul abajo a la derecha: descarga el ZIP nuevo, borra la
+carpeta vieja y descomprime la nueva. Tus preferencias y tu historial se
+conservan.
+
+
+QUE HAY DENTRO DE LA CARPETA
+----------------------------
+- PhotoText.bat  ... el que abre la aplicacion
+- app\           ... el programa (archivos de texto .py, se pueden leer)
+- python\        ... Python 3.13 oficial de python.org, en su version
+                     "embebida" (no se instala en el equipo ni toca el
+                     registro de Windows)
+- lib\           ... las librerias que usa la aplicacion
+
+No hace falta instalar nada ni pide permisos de administrador. Fuera de esta
+carpeta solo escribe en %APPDATA%\PhotoText: tus preferencias, el historial y
+un registro de errores (phototext.log, util si algo falla y pides ayuda).
+Para desinstalarlo, borra esta carpeta y esa.
+
+
+SI DICE QUE NO HAY PAQUETES DE OCR
+----------------------------------
+Windows necesita el paquete de reconocimiento de texto de tu idioma
+(normalmente ya viene instalado):
+
+  Configuracion > Hora e idioma > Idioma y region > (tu idioma) >
+  Opciones de idioma > Reconocimiento optico de caracteres (OCR) > Instalar
+
+
+REQUISITOS
+----------
+Windows 10 o 11 de 64 bits. Nada mas.
+
+
+CONSEJOS PARA QUE LEA MEJOR
+---------------------------
+- Captura solo el bloque de texto que te interesa, no toda la pantalla.
+- Cuanto mas grande se vea el texto en pantalla, mejor lo lee.
+- Si el resultado sale con errores, amplia el zoom del documento y repite
+  la captura.

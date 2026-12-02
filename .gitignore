@@ -1,0 +1,9 @@
+# Paquetes generados: se publican en GitHub Releases, no en el repositorio
+paquete/
+
+__pycache__/
+*.pyc
+.venv/
+
+# Configuracion local de Claude Code
+.claude/
